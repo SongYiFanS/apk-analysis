@@ -1,0 +1,6 @@
+cn\ijiami\apkanalysis\entity\TestEntity.class
+cn\ijiami\apkanalysis\entity\ApkSignInfo.class
+cn\ijiami\apkanalysis\ApkAnalysis.class
+cn\ijiami\apkanalysis\HexEncoding.class
+cn\ijiami\apkanalysis\entity\ParserResult.class
+cn\ijiami\apkanalysis\Main.class
